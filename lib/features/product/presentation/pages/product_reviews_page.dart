@@ -1,7 +1,7 @@
+import 'package:ecommerceapp/core/route/route_name.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/common/widgets/custom_app_bar.dart';
-import '../../../../core/route/app_router.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../init_dependencies.dart';
 import '../bloc/review_cubit.dart';

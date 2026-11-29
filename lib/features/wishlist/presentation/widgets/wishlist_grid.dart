@@ -1,7 +1,7 @@
+import 'package:ecommerceapp/core/route/route_name.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/common/widgets/product_card.dart';
-import '../../../../core/route/app_router.dart';
 import '../../domain/entities/wishlist_item.dart';
 import '../bloc/wishlist_cubit.dart';
 

@@ -1,6 +1,6 @@
+import 'package:ecommerceapp/core/route/route_name.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import '../../../../core/route/app_router.dart';
 import '../../../../core/utils/snackbar_helper.dart';
 import '../bloc/auth_bloc.dart';
 import '../bloc/password_visibility_cubit.dart';

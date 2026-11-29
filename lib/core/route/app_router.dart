@@ -1,5 +1,6 @@
 import 'package:ecommerceapp/core/common/entities/category.dart';
 import 'package:ecommerceapp/core/common/entities/product.dart';
+import 'package:ecommerceapp/core/route/route_name.dart';
 import 'package:flutter/material.dart';
 
 import '../../features/auth/presentation/pages/complete_profile_page.dart';
@@ -15,22 +16,6 @@ import '../../features/product/presentation/pages/create_review_page.dart';
 import '../../features/product/presentation/pages/product_details_page.dart';
 import '../../features/product/presentation/pages/product_reviews_page.dart';
 import '../../features/splash/presentation/pages/splash_page.dart';
-
-class AppRoutes {
-  static const String splash = '/';
-  static const String emailVerification = '/email-verification';
-  static const String signUp = '/sign-up';
-  static const String otpVerification = '/otp-verification';
-  static const String completeProfile = '/complete-profile';
-  static const String mainNav = '/main-nav';
-  static const String home = '/home';
-  static const String categories = '/categories';
-  static const String categoryProducts = '/category-products';
-  static const String productDetails = '/product-details';
-  static const String productReviews = '/product-reviews';
-  static const String createReview = '/create-review';
-  static const String cart = '/cart';
-}
 
 class AppRouter {
   static Route<dynamic> onGenerateRoute(RouteSettings settings) {

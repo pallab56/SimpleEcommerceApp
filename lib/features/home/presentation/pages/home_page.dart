@@ -1,3 +1,4 @@
+import 'package:ecommerceapp/core/route/route_name.dart';
 import 'package:ecommerceapp/features/wishlist/presentation/bloc/wishlist_cubit.dart';
 import 'package:ecommerceapp/features/wishlist/presentation/bloc/wishlist_state.dart';
 import 'package:flutter/material.dart';
@@ -8,7 +9,6 @@ import '../../../../core/common/entities/product.dart';
 import '../../../../core/common/widgets/product_card.dart';
 import '../../../../core/common/widgets/section_header.dart';
 import '../../../../core/constants/app_strings.dart';
-import '../../../../core/route/app_router.dart';
 import '../../../../init_dependencies.dart';
 import '../bloc/home_cubit.dart';
 import '../bloc/home_state.dart';

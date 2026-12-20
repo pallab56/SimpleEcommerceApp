@@ -9,6 +9,11 @@ A simple Flutter e-commerce mobile application built with **Clean Architecture**
 CraftyBay provides a clean, end-to-end shopping experience structured by feature with clear separation between `data`, `domain`, and `presentation` layers. Common UI components, theming, strings, assets, networking, and navigation are centralized under `lib/core/` to keep the codebase maintainable and easy to extend.
 
 ---
+## Screenshots
+
+| Craft Bay Complete Ui|
+| <img src="screenshot/craftbay.jpg" alt="Splash Screen" /> |
+---
 
 ## Features
 

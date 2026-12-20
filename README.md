@@ -11,8 +11,10 @@ CraftyBay provides a clean, end-to-end shopping experience structured by feature
 ---
 ## Screenshots
 
-| Craft Bay Complete Ui|
-| <img src="screenshot/craftbay.jpg" alt="Splash Screen" /> |
+Craft Bay Complete Ui:
+
+
+ <img src="screenshot/craftbay.jpg" alt="Splash Screen" /> 
 ---
 
 ## Features
